@@ -5,9 +5,9 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "source .env-prod.sh && node server.js",
-    "start:prod": "source .env-prod.sh && node server.js",
-    "start:dev": "source .env-dev.sh && nodemon server.js"
+    "start": "node init && source .env-prod.sh && node server.js",
+    "start:prod": "node init && source .env-prod.sh && node server.js",
+    "start:dev": "node init && source .env-dev.sh && nodemon server.js"
   },
   "keywords": [],
   "author": "",
